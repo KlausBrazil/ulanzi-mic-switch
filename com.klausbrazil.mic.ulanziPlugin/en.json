@@ -1,0 +1,34 @@
+{
+  "Name": "Mic Switch",
+  "Description": "Switch between two microphones with one key and mute the one in use.",
+  "Actions": [
+    {
+      "Name": "Switch microphone",
+      "Tooltip": "Tap to switch between microphones A and B. Hold to mute or unmute"
+    },
+    {
+      "Name": "Mute microphone",
+      "Tooltip": "Mute or unmute the microphone in use"
+    }
+  ],
+  "Localization": {
+    "current": "Current",
+    "mic-a": "Microphone A",
+    "mic-b": "Microphone B",
+    "icon-a": "Icon A",
+    "icon-b": "Icon B",
+    "icon-microphone": "Microphone",
+    "icon-headset": "Headset",
+    "icon-lapel": "Lapel mic",
+    "icon-webcam": "Webcam",
+    "help-switch": "Tap to switch between the two microphones. Hold to mute or unmute. The icon of each one appears on the key.",
+    "help-mute": "Mutes or unmutes the microphone in use.",
+    "none": "None",
+    "choose": "Choose…",
+    "previous": "Previous microphone",
+    "disconnected": "(disconnected)",
+    "muted": "Muted",
+    "toast-unset": "Open the key settings and choose microphone A.",
+    "toast-missing": "The other microphone is not connected."
+  }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mic Switch</title>
+  <link rel="stylesheet" href="../libs/css/udpi.css">
+</head>
+
+<body>
+  <div class="udpi-wrapper">
+    <div class="udpi-item">
+      <div class="udpi-item-label" data-localize="current">Current</div>
+      <span class="udpi-item-value" id="current">…</span>
+    </div>
+
+    <div id="switch-settings">
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize="mic-a">Microphone A</div>
+        <select class="udpi-item-value" id="micA"></select>
+      </div>
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize="icon-a">Icon A</div>
+        <select class="udpi-item-value" id="iconA">
+          <option value="microphone" data-localize="icon-microphone">Microphone</option>
+          <option value="headset" data-localize="icon-headset">Headset</option>
+          <option value="lapel" data-localize="icon-lapel">Lapel mic</option>
+          <option value="webcam" data-localize="icon-webcam">Webcam</option>
+        </select>
+      </div>
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize="mic-b">Microphone B</div>
+        <select class="udpi-item-value" id="micB"></select>
+      </div>
+      <div class="udpi-item">
+        <div class="udpi-item-label" data-localize="icon-b">Icon B</div>
+        <select class="udpi-item-value" id="iconB">
+          <option value="microphone" data-localize="icon-microphone">Microphone</option>
+          <option value="headset" data-localize="icon-headset">Headset</option>
+          <option value="lapel" data-localize="icon-lapel">Lapel mic</option>
+          <option value="webcam" data-localize="icon-webcam">Webcam</option>
+        </select>
+      </div>
+      <p class="tip info" data-localize="help-switch">Tap to switch between the two microphones. Hold to mute or unmute.</p>
+    </div>
+
+    <p class="tip info" id="mute-help" data-localize="help-mute">Mutes or unmutes the microphone in use.</p>
+  </div>
+
+  <script src="../libs/js/constants.js"></script>
+  <script src="../libs/js/eventEmitter.js"></script>
+  <script src="../libs/js/timers.js"></script>
+  <script src="../libs/js/utils.js"></script>
+  <script src="../libs/js/ulanziApi.js"></script>
+  <script src="inspector.js"></script>
+</body>
+
+</html>

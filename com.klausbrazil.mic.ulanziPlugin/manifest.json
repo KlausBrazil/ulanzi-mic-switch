@@ -1,0 +1,59 @@
+{
+  "Version": "1.0.0",
+  "Author": "Luis Gustavo (Klaus The Jackal)",
+  "Name": "Mic Switch",
+  "Description": "Switch between two microphones with one key and mute the one in use.",
+  "Icon": "assets/icon.png",
+  "UUID": "com.klausbrazil.ulanzideck.mic",
+  "Category": "Mic Switch",
+  "CategoryIcon": "assets/icon.png",
+  "CodePath": "plugin/app.js",
+  "Type": "JavaScript",
+  "PrivateAPI": true,
+  "SupportedInMultiActions": true,
+  "Actions": [
+    {
+      "Name": "Switch microphone",
+      "Tooltip": "Tap to switch between microphones A and B. Hold to mute or unmute",
+      "Icon": "assets/icon.png",
+      "UUID": "com.klausbrazil.ulanzideck.mic.switch",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "state": 0,
+      "States": [
+        {
+          "Image": "assets/mic-a.png"
+        }
+      ],
+      "SupportedInMultiActions": true
+    },
+    {
+      "Name": "Mute microphone",
+      "Tooltip": "Mute or unmute the microphone in use",
+      "Icon": "assets/icon-mute.png",
+      "UUID": "com.klausbrazil.ulanzideck.mic.mute",
+      "PropertyInspectorPath": "property-inspector/inspector.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "state": 0,
+      "States": [
+        {
+          "Image": "assets/mic-on.png"
+        }
+      ],
+      "SupportedInMultiActions": true
+    }
+  ],
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Software": {
+    "MinimumVersion": "5.0"
+  }
+}

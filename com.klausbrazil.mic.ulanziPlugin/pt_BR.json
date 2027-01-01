@@ -1,0 +1,34 @@
+{
+  "Name": "Microfones",
+  "Description": "Alterna entre dois microfones com uma tecla e muta o que estiver em uso.",
+  "Actions": [
+    {
+      "Name": "Alternar microfone",
+      "Tooltip": "Toque para alternar entre os microfones A e B. Segure para mutar ou desmutar"
+    },
+    {
+      "Name": "Mutar microfone",
+      "Tooltip": "Muta ou desmuta o microfone em uso"
+    }
+  ],
+  "Localization": {
+    "current": "Atual",
+    "mic-a": "Microfone A",
+    "mic-b": "Microfone B",
+    "icon-a": "Desenho A",
+    "icon-b": "Desenho B",
+    "icon-microphone": "Microfone",
+    "icon-headset": "Headset",
+    "icon-lapel": "Lapela",
+    "icon-webcam": "Webcam",
+    "help-switch": "Toque para alternar entre os dois microfones. Segure para mutar ou desmutar. O desenho de cada um aparece na tecla.",
+    "help-mute": "Muta ou desmuta o microfone em uso.",
+    "none": "Nenhum",
+    "choose": "Escolha…",
+    "previous": "Microfone anterior",
+    "disconnected": "(desconectado)",
+    "muted": "Mutado",
+    "toast-unset": "Abra as configurações da tecla e escolha o microfone A.",
+    "toast-missing": "O outro microfone não está conectado."
+  }
+}
